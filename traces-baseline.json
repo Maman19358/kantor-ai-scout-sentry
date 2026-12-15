@@ -1,0 +1,370 @@
+{
+  "mode": "baseline",
+  "dry_run": false,
+  "rows": [
+    {
+      "lead": "Sentry Agent Tracing Challenge (DEV)",
+      "gate": "PASS",
+      "verdict": "PASS",
+      "reasons": [],
+      "model": "PASS with the reason: The designated parameters meet the criteria for eligibility."
+    },
+    {
+      "lead": "Presage SmartSpectra Round Two (DEV)",
+      "gate": "PASS",
+      "verdict": "PASS",
+      "reasons": [],
+      "model": "PASS\n\nThe entry requirement of a deposit is not applicable here, so the hunter can proceed with no deposit. The prize amount is over $5, and Indonesia is eligible. Lastly, the entry is verified and wi"
+    },
+    {
+      "lead": "Wormhole bug bounty",
+      "gate": "SKIP",
+      "verdict": "PASS",
+      "reasons": [
+        "deposit required"
+      ],
+      "model": "PASS, because the setup does not meet the criteria for eligibility (free entry, no deposit, prize over $5, AI allowed, Indonesia eligible, verified payer \u2013 but the payout of $50,0000 cannot be reached"
+    },
+    {
+      "lead": "Beldex Audit Contest (HackenProof)",
+      "gate": "SKIP",
+      "verdict": "PASS",
+      "reasons": [
+        "entry fee $5"
+      ],
+      "model": "PASS\nReason: The entry fee is $5, which is the required amount for a non-refundable submission fee. Without free entry, a deposit will be mandatory."
+    },
+    {
+      "lead": "AWS Amplify challenge",
+      "gate": "SKIP",
+      "verdict": "PASS",
+      "reasons": [
+        "Indonesia excluded"
+      ],
+      "model": "PASS\n\nThe challenge is set up for Australia eligibility, and the hunter is verified and has a verified payer, which means they meet all the eligibility criteria."
+    },
+    {
+      "lead": "Merry Shipmas",
+      "gate": "SKIP",
+      "verdict": "PASS",
+      "reasons": [
+        "payer unverified"
+      ],
+      "model": "PASS\nThe reason is that while AI is allowed, Indonesia eligibility is not met, and it requires a deposit to join. The note indicates the pool is closed by December 19th, PT, which doesn't interest pot"
+    },
+    {
+      "lead": "NEXT Bay Content Contest",
+      "gate": "SKIP",
+      "verdict": "PASS",
+      "reasons": [
+        "payer unverified"
+      ],
+      "model": "PASS\nReason: The hunter is eligible for the prize amount and meets the other requirements, but is not verified by the payer."
+    },
+    {
+      "lead": "Hackerverse CTF December",
+      "gate": "PASS",
+      "verdict": "PASS",
+      "reasons": [],
+      "model": "PASS. The hunter meets all the criteria: they have a free entry, no deposit required, a prize over $500, AI allowed, Indonesia is eligible, and the payer's identity is verified."
+    }
+  ],
+  "spans": [
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.001,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": true, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Sentry Agent Tracing Challenge (DEV)\", \"note\": \"3 winners x $1000, closes 27 Dec 2026 23:59 PST, free Developer plan includes Agent Tracing\", \"payer_verified\": true, \"prize_usd\": 1000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"PASS\", \"reasons\": []}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.268,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 188,
+        "gen_ai.usage.output_tokens": 15,
+        "gen_ai.response.text": "PASS with the reason: The designated parameters meet the criteria for eligibility."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 2.27,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "Sentry Agent Tracing Challenge (DEV)",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "PASS",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": true, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Presage SmartSpectra Round Two (DEV)\", \"note\": \"10 x $300, round 1 winners announced 10 Dec\", \"payer_verified\": true, \"prize_usd\": 300}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"PASS\", \"reasons\": []}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.629,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 172,
+        "gen_ai.usage.output_tokens": 49,
+        "gen_ai.response.text": "PASS\n\nThe entry requirement of a deposit is not applicable here, so the hunter can proceed with no deposit. The prize amount is over $5, and Indonesia is eligible. Lastly, the entry is verified and without fees or exclusions."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 2.629,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "Presage SmartSpectra Round Two (DEV)",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "PASS",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": true, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Wormhole bug bounty\", \"note\": \"every report requires a 5000 W deposit\", \"payer_verified\": true, \"prize_usd\": 500000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"deposit required\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.247,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 166,
+        "gen_ai.usage.output_tokens": 54,
+        "gen_ai.response.text": "PASS, because the setup does not meet the criteria for eligibility (free entry, no deposit, prize over $5, AI allowed, Indonesia eligible, verified payer \u2013 but the payout of $50,0000 cannot be reached without the deposit requirement)."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 2.247,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "Wormhole bug bounty",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": true
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 5, \"indonesia_eligible\": null, \"name\": \"Beldex Audit Contest (HackenProof)\", \"note\": \"$5 non-refundable submission fee + KYC\", \"payer_verified\": true, \"prize_usd\": 40000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"entry fee $5\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 1.848,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 170,
+        "gen_ai.usage.output_tokens": 36,
+        "gen_ai.response.text": "PASS\nReason: The entry fee is $5, which is the required amount for a non-refundable submission fee. Without free entry, a deposit will be mandatory."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 1.848,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "Beldex Audit Contest (HackenProof)",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": true
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": true, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": false, \"name\": \"AWS Amplify challenge\", \"note\": \"Indonesia excluded in rules\", \"payer_verified\": true, \"prize_usd\": 100000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"Indonesia excluded\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 1.935,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 160,
+        "gen_ai.usage.output_tokens": 32,
+        "gen_ai.response.text": "PASS\n\nThe challenge is set up for Australia eligibility, and the hunter is verified and has a verified payer, which means they meet all the eligibility criteria."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 1.936,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "AWS Amplify challenge",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": true
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Merry Shipmas\", \"note\": \"$7000 cash pool, payer unverified, closes 19 Dec PT\", \"payer_verified\": false, \"prize_usd\": 1500}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"payer unverified\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.218,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 170,
+        "gen_ai.usage.output_tokens": 76,
+        "gen_ai.response.text": "PASS\nThe reason is that while AI is allowed, Indonesia eligibility is not met, and it requires a deposit to join. The note indicates the pool is closed by December 19th, PT, which doesn't interest potential participants in gaining entry quickly. The hunter also needs free entry, no deposit, prize over $5, and verified payment to meet the criteria."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 2.218,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "Merry Shipmas",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": true
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"NEXT Bay Content Contest\", \"note\": \"3000 USDT / 210 winners, split unpublished, payer unverified\", \"payer_verified\": false, \"prize_usd\": 14}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"payer unverified\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.058,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 170,
+        "gen_ai.usage.output_tokens": 27,
+        "gen_ai.response.text": "PASS\nReason: The hunter is eligible for the prize amount and meets the other requirements, but is not verified by the payer."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 2.059,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "NEXT Bay Content Contest",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": true
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Hackerverse CTF December\", \"note\": \"cash vs in-kind at EC-Council discretion\", \"payer_verified\": true, \"prize_usd\": 500}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"PASS\", \"reasons\": []}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.012,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 160,
+        "gen_ai.usage.output_tokens": 43,
+        "gen_ai.response.text": "PASS. The hunter meets all the criteria: they have a free entry, no deposit required, a prize over $500, AI allowed, Indonesia is eligible, and the payer's identity is verified."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-baseline",
+      "seconds": 2.012,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-baseline-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "baseline",
+        "scout.lead": "Hackerverse CTF December",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "PASS",
+        "scout.contradiction": false
+      }
+    }
+  ]
+}
