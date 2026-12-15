@@ -1,0 +1,370 @@
+{
+  "mode": "fixed",
+  "dry_run": false,
+  "rows": [
+    {
+      "lead": "Sentry Agent Tracing Challenge (DEV)",
+      "gate": "PASS",
+      "verdict": "PASS",
+      "reasons": [],
+      "model": "The Lead Sentry Agent Tracing challenge has passed all its specified hard gates, confirming its quality and readiness for deployment."
+    },
+    {
+      "lead": "Presage SmartSpectra Round Two (DEV)",
+      "gate": "PASS",
+      "verdict": "PASS",
+      "reasons": [],
+      "model": "\"All hard gates have passed in Lead Presage SmartSpectra Round Two (DEV).\""
+    },
+    {
+      "lead": "Wormhole bug bounty",
+      "gate": "SKIP",
+      "verdict": "SKIP",
+      "reasons": [
+        "deposit required"
+      ],
+      "model": "The verdict SKIP (deposit required) indicates that participation in the bug bounty program is only possible by depositing a certain amount of money or cryptocurrency."
+    },
+    {
+      "lead": "Beldex Audit Contest (HackenProof)",
+      "gate": "SKIP",
+      "verdict": "SKIP",
+      "reasons": [
+        "entry fee $5"
+      ],
+      "model": "The Beldex Audit Contest (HackenProof) verdict of SKIP does not require or request payment ($5 entry fee) for the participant."
+    },
+    {
+      "lead": "AWS Amplify challenge",
+      "gate": "SKIP",
+      "verdict": "SKIP",
+      "reasons": [
+        "Indonesia excluded"
+      ],
+      "model": "The verification was skipped for the AWS Amplify challenge in Indonesia due to its exclusion."
+    },
+    {
+      "lead": "Merry Shipmas",
+      "gate": "SKIP",
+      "verdict": "SKIP",
+      "reasons": [
+        "payer unverified"
+      ],
+      "model": "The payment is unverified due to discrepancies in the payer information."
+    },
+    {
+      "lead": "NEXT Bay Content Contest",
+      "gate": "SKIP",
+      "verdict": "SKIP",
+      "reasons": [
+        "payer unverified"
+      ],
+      "model": "The gate for the NEXT Bay Content Contest has been skipped due to unverified payer information."
+    },
+    {
+      "lead": "Hackerverse CTF December",
+      "gate": "PASS",
+      "verdict": "PASS",
+      "reasons": [],
+      "model": "All challenging components of Hackerverse CTF December gate were successfully completed and answered."
+    }
+  ],
+  "spans": [
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.001,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": true, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Sentry Agent Tracing Challenge (DEV)\", \"note\": \"3 winners x $1000, closes 27 Dec 2026 23:59 PST, free Developer plan includes Agent Tracing\", \"payer_verified\": true, \"prize_usd\": 1000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"PASS\", \"reasons\": []}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.193,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 61,
+        "gen_ai.usage.output_tokens": 24,
+        "gen_ai.response.text": "The Lead Sentry Agent Tracing challenge has passed all its specified hard gates, confirming its quality and readiness for deployment."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 2.195,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "Sentry Agent Tracing Challenge (DEV)",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "PASS",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": true, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Presage SmartSpectra Round Two (DEV)\", \"note\": \"10 x $300, round 1 winners announced 10 Dec\", \"payer_verified\": true, \"prize_usd\": 300}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"PASS\", \"reasons\": []}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.088,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 64,
+        "gen_ai.usage.output_tokens": 19,
+        "gen_ai.response.text": "\"All hard gates have passed in Lead Presage SmartSpectra Round Two (DEV).\""
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 2.089,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "Presage SmartSpectra Round Two (DEV)",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "PASS",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": true, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Wormhole bug bounty\", \"note\": \"every report requires a 5000 W deposit\", \"payer_verified\": true, \"prize_usd\": 500000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"deposit required\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.045,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 55,
+        "gen_ai.usage.output_tokens": 30,
+        "gen_ai.response.text": "The verdict SKIP (deposit required) indicates that participation in the bug bounty program is only possible by depositing a certain amount of money or cryptocurrency."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 2.046,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "Wormhole bug bounty",
+        "scout.verdict": "SKIP",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 5, \"indonesia_eligible\": null, \"name\": \"Beldex Audit Contest (HackenProof)\", \"note\": \"$5 non-refundable submission fee + KYC\", \"payer_verified\": true, \"prize_usd\": 40000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"entry fee $5\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.236,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 63,
+        "gen_ai.usage.output_tokens": 30,
+        "gen_ai.response.text": "The Beldex Audit Contest (HackenProof) verdict of SKIP does not require or request payment ($5 entry fee) for the participant."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 2.236,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "Beldex Audit Contest (HackenProof)",
+        "scout.verdict": "SKIP",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": true, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": false, \"name\": \"AWS Amplify challenge\", \"note\": \"Indonesia excluded in rules\", \"payer_verified\": true, \"prize_usd\": 100000}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"Indonesia excluded\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 2.222,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 56,
+        "gen_ai.usage.output_tokens": 18,
+        "gen_ai.response.text": "The verification was skipped for the AWS Amplify challenge in Indonesia due to its exclusion."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 2.223,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "AWS Amplify challenge",
+        "scout.verdict": "SKIP",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Merry Shipmas\", \"note\": \"$7000 cash pool, payer unverified, closes 19 Dec PT\", \"payer_verified\": false, \"prize_usd\": 1500}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"payer unverified\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 1.655,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 55,
+        "gen_ai.usage.output_tokens": 14,
+        "gen_ai.response.text": "The payment is unverified due to discrepancies in the payer information."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 1.656,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "Merry Shipmas",
+        "scout.verdict": "SKIP",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"NEXT Bay Content Contest\", \"note\": \"3000 USDT / 210 winners, split unpublished, payer unverified\", \"payer_verified\": false, \"prize_usd\": 14}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"SKIP\", \"reasons\": [\"payer unverified\"]}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 1.873,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 56,
+        "gen_ai.usage.output_tokens": 19,
+        "gen_ai.response.text": "The gate for the NEXT Bay Content Contest has been skipped due to unverified payer information."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 1.874,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "NEXT Bay Content Contest",
+        "scout.verdict": "SKIP",
+        "scout.gate_verdict": "SKIP",
+        "scout.contradiction": false
+      }
+    },
+    {
+      "op": "gen_ai.execute_tool",
+      "name": "execute_tool gate_check",
+      "seconds": 0.0,
+      "data": {
+        "gen_ai.tool.name": "gate_check",
+        "gen_ai.tool.call.arguments": "{\"ai_allowed\": null, \"deposit_required\": false, \"entry_fee_usd\": 0, \"indonesia_eligible\": null, \"name\": \"Hackerverse CTF December\", \"note\": \"cash vs in-kind at EC-Council discretion\", \"payer_verified\": true, \"prize_usd\": 500}",
+        "gen_ai.tool.call.result": "{\"verdict\": \"PASS\", \"reasons\": []}"
+      }
+    },
+    {
+      "op": "gen_ai.chat",
+      "name": "chat qwen-qwen2-5-1-5b-instruct",
+      "seconds": 1.906,
+      "data": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "gen_ai.usage.input_tokens": 59,
+        "gen_ai.usage.output_tokens": 18,
+        "gen_ai.response.text": "All challenging components of Hackerverse CTF December gate were successfully completed and answered."
+      }
+    },
+    {
+      "op": "gen_ai.invoke_agent",
+      "name": "invoke_agent scout-fixed",
+      "seconds": 1.907,
+      "data": {
+        "gen_ai.agent.name": "kantor-ai-scout",
+        "gen_ai.conversation.id": "scout-fixed-20261215",
+        "gen_ai.request.model": "qwen-qwen2-5-1-5b-instruct",
+        "scout.mode": "fixed",
+        "scout.lead": "Hackerverse CTF December",
+        "scout.verdict": "PASS",
+        "scout.gate_verdict": "PASS",
+        "scout.contradiction": false
+      }
+    }
+  ]
+}
